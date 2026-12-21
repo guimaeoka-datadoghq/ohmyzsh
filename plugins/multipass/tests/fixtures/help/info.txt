@@ -1,0 +1,18 @@
+Usage: multipass info [options] <instance>[.snapshot] [<instance>[.snapshot] ...]
+Display information about instances or snapshots
+
+Options:
+  -h, --help         Displays help on commandline options
+  -v, --verbose      Increase logging verbosity. Repeat the 'v' in the short
+                     option for more detail. Maximum verbosity is obtained with
+                     4 (or more) v's, i.e. -vvvv.
+  --snapshots        Display detailed information about the snapshots of
+                     specified instances. This option has no effect on snapshot
+                     arguments. Omit instance/snapshot arguments to obtain
+                     detailed information on all the snapshots of all instances.
+  --format <format>  Output info in the requested format.
+                     Valid formats are: table (default), json, csv and yaml.
+
+Arguments:
+  instance/snapshot  Names of instances or snapshots to display information
+                     about

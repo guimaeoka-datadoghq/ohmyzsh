@@ -1,0 +1,20 @@
+Usage: multipass stop [options] [<name> ...]
+Stop the named instances. Exits with return code 0 
+if successful.
+
+Options:
+  -h, --help         Displays help on commandline options
+  -v, --verbose      Increase logging verbosity. Repeat the 'v' in the short
+                     option for more detail. Maximum verbosity is obtained with
+                     4 (or more) v's, i.e. -vvvv.
+  --all              Stop all instances
+  -t, --time <time>  Time from now, in minutes, to delay shutdown of the
+                     instance
+  -c, --cancel       Cancel a pending delayed shutdown
+  --force            Force the instance to shut down immediately. Warning: This
+                     could potentially corrupt a running instance, so use with
+                     caution.
+
+Arguments:
+  name               Names of instances to stop. If omitted, and without the
+                     --all option, 'primary' will be assumed.

@@ -1,0 +1,15 @@
+Usage: multipass wait-ready [options]
+Wait for the Multipass daemon to be ready. This command will block until the
+daemon has initialized, fetched up-to-date image information, and is ready to
+accept requests. Its main use is to prevent failures caused by incomplete
+initialization in batch operations. An optional timeout aborts the command if
+reached.
+
+Options:
+  -h, --help           Displays help on commandline options
+  -v, --verbose        Increase logging verbosity. Repeat the 'v' in the short
+                       option for more detail. Maximum verbosity is obtained
+                       with 4 (or more) v's, i.e. -vvvv.
+  --timeout <timeout>  Maximum time, in seconds, to wait for the command to
+                       complete. Note that some background operations may
+                       continue beyond that.

@@ -1,0 +1,16 @@
+Usage: multipass delete [options] <instance>[.snapshot] [<instance>[.snapshot] ...]
+Delete instances and snapshots (in stopped instances). Instances can be purged immediately or later on,
+with the "purge" command. Until they are purged, instances can be recovered
+with the "recover" command. Snapshots cannot be recovered after deletion and must be purged at once.
+
+Options:
+  -h, --help     Displays help on commandline options
+  -v, --verbose  Increase logging verbosity. Repeat the 'v' in the short option
+                 for more detail. Maximum verbosity is obtained with 4 (or more)
+                 v's, i.e. -vvvv.
+  --all          Delete all instances and snapshots
+  -p, --purge    Permanently delete specified instances and snapshots
+                 immediately
+
+Arguments:
+  name           Names of instances and snapshots to delete

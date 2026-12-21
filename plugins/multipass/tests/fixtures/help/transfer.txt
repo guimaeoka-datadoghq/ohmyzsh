@@ -1,0 +1,16 @@
+Usage: multipass transfer [options] <source> [<source> ...] <destination>
+Copy files and directories between the host and instances.
+
+Options:
+  -h, --help       Displays help on commandline options
+  -v, --verbose    Increase logging verbosity. Repeat the 'v' in the short
+                   option for more detail. Maximum verbosity is obtained with 4
+                   (or more) v's, i.e. -vvvv.
+  -r, --recursive  Recursively copy entire directories
+  -p, --parents    Make parent directories as needed
+
+Arguments:
+  source           One or more paths to transfer, prefixed with <name:> for
+                   paths inside the instance, or '-' for stdin
+  destination      The destination path, prefixed with <name:> for a path
+                   inside the instance, or '-' for stdout

@@ -1,0 +1,16 @@
+Usage: multipass exec [options] <name> [--] <command>
+Run a command on an instance
+
+Options:
+  -h, --help                      Displays help on commandline options
+  -v, --verbose                   Increase logging verbosity. Repeat the 'v' in
+                                  the short option for more detail. Maximum
+                                  verbosity is obtained with 4 (or more) v's,
+                                  i.e. -vvvv.
+  -d, --working-directory <dir>   Change to <dir> before execution
+  -n, --no-map-working-directory  Do not map the host execution path to a
+                                  mounted path
+
+Arguments:
+  name                            Name of instance to execute the command on
+  command                         Command to execute on the instance

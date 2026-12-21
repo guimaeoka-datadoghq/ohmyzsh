@@ -1,0 +1,8 @@
+Usage: multipass purge [options]
+Purge all deleted instances permanently, including all their data.
+
+Options:
+  -h, --help     Displays help on commandline options
+  -v, --verbose  Increase logging verbosity. Repeat the 'v' in the short option
+                 for more detail. Maximum verbosity is obtained with 4 (or more)
+                 v's, i.e. -vvvv.

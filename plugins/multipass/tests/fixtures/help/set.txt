@@ -1,0 +1,20 @@
+Usage: multipass set [options] <key>[=<value>]
+Set, to the given value, the configuration setting corresponding to the given key.
+
+Some common settings keys are:
+  - client.primary-name
+  - local.driver
+  - local.privileged-mounts
+
+Use `multipass get --keys` to obtain the full list of available settings at any given time.
+
+Options:
+  -h, --help     Displays help on commandline options
+  -v, --verbose  Increase logging verbosity. Repeat the 'v' in the short option
+                 for more detail. Maximum verbosity is obtained with 4 (or more)
+                 v's, i.e. -vvvv.
+
+Arguments:
+  keyval         A key, or a key-value pair. The key specifies a path to the
+                 setting to configure. The value is its intended value. If only
+                 the key is given, the value will be prompted for.

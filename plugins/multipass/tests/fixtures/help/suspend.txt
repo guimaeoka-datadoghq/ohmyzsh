@@ -1,0 +1,14 @@
+Usage: multipass suspend [options] [<name> ...]
+Suspend the named instances, if running. Exits with
+return code 0 if successful.
+
+Options:
+  -h, --help     Displays help on commandline options
+  -v, --verbose  Increase logging verbosity. Repeat the 'v' in the short option
+                 for more detail. Maximum verbosity is obtained with 4 (or more)
+                 v's, i.e. -vvvv.
+  --all          Suspend all instances
+
+Arguments:
+  name           Names of instances to suspend. If omitted, and without the
+                 --all option, 'primary' will be assumed.

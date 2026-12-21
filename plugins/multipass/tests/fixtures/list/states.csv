@@ -1,0 +1,8 @@
+Name,State,IPv4,Release,AllIPv4,Zone,Zone available
+run1,Running,192.168.64.5,Ubuntu 24.04 LTS,"192.168.64.5,10.0.0.7",zone1,true
+stop1,Stopped,,Ubuntu 24.04 LTS,"",zone1,true
+gone1,Deleted,,Not Available,"",zone1,true
+sus1,Suspended,,Ubuntu 24.04 LTS,"",zone2,true
+delay1,Delayed Shutdown,192.168.64.9,Ubuntu 24.04 LTS,"192.168.64.9",zone1,true
+primary,Running,192.168.64.6,Ubuntu 24.04 LTS,"192.168.64.6",zone1,true
+unk1,Unknown,,Not Available,"",zone3,false

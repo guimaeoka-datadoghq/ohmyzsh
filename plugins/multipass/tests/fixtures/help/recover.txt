@@ -1,0 +1,12 @@
+Usage: multipass recover [options] <name> [<name> ...]
+Recover deleted instances so they can be used again.
+
+Options:
+  -h, --help     Displays help on commandline options
+  -v, --verbose  Increase logging verbosity. Repeat the 'v' in the short option
+                 for more detail. Maximum verbosity is obtained with 4 (or more)
+                 v's, i.e. -vvvv.
+  --all          Recover all deleted instances
+
+Arguments:
+  name           Names of instances to recover

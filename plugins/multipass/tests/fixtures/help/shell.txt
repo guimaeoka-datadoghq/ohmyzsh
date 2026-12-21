@@ -1,0 +1,18 @@
+Usage: multipass shell [options] [<name>]
+Open a shell prompt on the instance. If the instance is not running, it will be started automatically.
+
+Options:
+  -h, --help           Displays help on commandline options
+  -v, --verbose        Increase logging verbosity. Repeat the 'v' in the short
+                       option for more detail. Maximum verbosity is obtained
+                       with 4 (or more) v's, i.e. -vvvv.
+  --timeout <timeout>  Maximum time, in seconds, to wait for the command to
+                       complete. Note that some background operations may
+                       continue beyond that. By default, instance startup and
+                       initialization is limited to 5 minutes each.
+
+Arguments:
+  name                 Name of the instance to open a shell on. If omitted,
+                       'primary' (the configured primary instance name) will be
+                       assumed. If the instance is not running, an attempt is
+                       made to start it (see `start` for more info).

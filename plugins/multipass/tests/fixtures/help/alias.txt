@@ -1,0 +1,17 @@
+Usage: multipass alias [options] <definition> [<name>]
+Create an alias to be executed on a given instance.
+
+Options:
+  -h, --help                      Displays help on commandline options
+  -v, --verbose                   Increase logging verbosity. Repeat the 'v' in
+                                  the short option for more detail. Maximum
+                                  verbosity is obtained with 4 (or more) v's,
+                                  i.e. -vvvv.
+  -n, --no-map-working-directory  Do not automatically map the host execution
+                                  path to a mounted path
+
+Arguments:
+  definition                      Alias definition in the form
+                                  <instance>:<command>
+  name                            Name given to the alias being defined,
+                                  defaults to <command>

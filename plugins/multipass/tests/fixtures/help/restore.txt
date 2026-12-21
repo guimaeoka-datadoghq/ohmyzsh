@@ -1,0 +1,14 @@
+Usage: multipass restore [options] <instance>.<snapshot>
+Restore a stopped instance to the state of a previously taken snapshot.
+
+Options:
+  -h, --help         Displays help on commandline options
+  -v, --verbose      Increase logging verbosity. Repeat the 'v' in the short
+                     option for more detail. Maximum verbosity is obtained with
+                     4 (or more) v's, i.e. -vvvv.
+  -d, --destructive  Discard the current state of the instance
+
+Arguments:
+  instance.snapshot  The instance to restore and snapshot to use, in
+                     <instance>.<snapshot> format, where <instance> is the name
+                     of an instance, and <snapshot> is the name of a snapshot

@@ -1,0 +1,12 @@
+Usage: multipass networks [options]
+List host network devices (physical interfaces, virtual switches, bridges)
+available to integrate with using the `--network` switch to the `launch`
+command.
+
+Options:
+  -h, --help         Displays help on commandline options
+  -v, --verbose      Increase logging verbosity. Repeat the 'v' in the short
+                     option for more detail. Maximum verbosity is obtained with
+                     4 (or more) v's, i.e. -vvvv.
+  --format <format>  Output list in the requested format.
+                     Valid formats are: table (default), json, csv and yaml
